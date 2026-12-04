@@ -1,0 +1,12 @@
+Yes. For SMTP over implicit TLS (port 465), send a multipart/mixed message: one part is the text body, and another is the file encoded as Base64. The example below is the SMTP/MIME portion; call it after your MRE app has established TLS and initialized BearSSL’s br_sslio_context.
+
+smtp_attachment.cpp
+
+Example call from your MRE app
+Convert the file path to UCS-2 as the MRE file API expects, then call this after the TLS handshake. For example, adapt the configuration and TLS object names to your app:
+
+attachment_call_example.cpp
+
+Set the host, credentials, addresses, and file path in your local configuration. The attachment filename, subject, and addresses are inserted into mail headers, so don’t use untrusted text there without rejecting CR/LF characters.
+
+Important: this assumes implicit TLS on port 465 and uses AUTH LOGIN. It also does not verify the server certificate when used with your no_cert_check TLS setup. That is risky for real credentials: TLS encrypts the connection, but without certificate verification the app cannot confirm it connected to your actual mail provider.
