@@ -15,18 +15,6 @@ Never commit your real SMTP password. The checked-in `main/config.h` contains pl
 - The left softkey starts the send operation; the right softkey exits.
 - Does **not** implement STARTTLS/port 587, attachments, recipient entry, or certificate validation.
 
-## Dependencies and build
-
-This repository expects:
-
-1. An MRE 3.0 SDK and TinyMRESDK, as used by the linked MRE sample.
-2. BearSSL headers/implementation from the linked sample. By default CMake expects that repository next to this checkout as `../mre_https_get_gz/include`. Override `MRE_BEARSSL_INCLUDE_DIR` if it is elsewhere.
-3. The same MRE helper CMake files (`cmake/`, `common/`, `mreapi/`, `resourses/`, and `run/`) as in `RDZDX/mre_https_get_gz`. Copy those build-support directories from that sample into this repository, or adapt the CMake files for your local SDK layout. They are intentionally not duplicated here.
-
-Configure the SMTP endpoint and sender/recipient in `main/config.h`. Then configure/build with the MRE toolchain, following the `mre_https_get_gz` build instructions and its CMake/toolchain files. For Nokia handsets, package/sign the VXP for the target device/SIM as required by your signing setup.
-
-The repository currently provides the application source and a CMake entry point, but has not been built or tested against a particular MRE SDK/device. API/toolchain differences may require adjustment.
-
 ## Provider settings
 
 Use your provider's SMTP hostname and an app-specific password. `smtp.gmail.com:465` is an example endpoint; providers may require account settings or app passwords to be enabled. Set a valid sender address and a recipient you control.
