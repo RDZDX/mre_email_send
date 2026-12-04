@@ -15,10 +15,6 @@ Never commit your real SMTP password. The checked-in `main/config.h` contains pl
 - The left softkey starts the send operation; the right softkey exits.
 - Does **not** implement STARTTLS/port 587, attachments, recipient entry, or certificate validation.
 
-## Provider settings
-
-Use your provider's SMTP hostname and an app-specific password. `smtp.gmail.com:465` is an example endpoint; providers may require account settings or app passwords to be enabled. Set a valid sender address and a recipient you control.
-
 ## License
 
 MIT. The BearSSL dependency and MRE sample retain their respective licenses; see their upstream repositories.
