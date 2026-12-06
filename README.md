@@ -15,6 +15,12 @@ Never commit your real SMTP password. The checked-in `main/config.h` contains pl
 - The left softkey starts the send operation; the right softkey exits.
 - Does **not** implement STARTTLS/port 587, attachments, recipient entry, or certificate validation.
 
+## Download
+
+ - Application file - "[mre_email_send.vxp](https://rdzdx.github.io/mre_email_send/mre_email_send.vxp)"
+ - For using with Nokia mobile phone, app must be signed with IMSI (your SIM card) code. https://vxpatch.luxferre.top/
+![alt text](https://rdzdx.github.io/mre_email_send/picture.jpg)
+
 ## License
 
 MIT. The BearSSL dependency and MRE sample retain their respective licenses; see their upstream repositories.
