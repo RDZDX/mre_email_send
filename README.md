@@ -22,6 +22,8 @@ Never commit your real SMTP password. The checked-in `main/config.h` contains pl
 
 ![alt text](https://rdzdx.github.io/mre_email_send/picture.jpg)
 
+![alt text](https://rdzdx.github.io/mre_email_send/picture1.jpg)
+
 ## License
 
 MIT. The BearSSL dependency and MRE sample retain their respective licenses; see their upstream repositories.
