@@ -1,0 +1,13 @@
+[smtp]
+host="smtp.example.com"
+port="465"
+
+[auth]
+username="your@example.com"
+password="YOUR_PASSWORD"
+
+[mail]
+from_name="Name Surname"
+from="your@example.com"
+to="recipient@example.com"
+subject="Test from Nokia MRE"
